@@ -27,7 +27,7 @@ sequenceDiagram
     RoutePreviewScreen ->> SearchScreen: klick start, [finish]
     SearchScreen ->> LandingScreen: [finish]
     LandingScreen -->> NavigationSession: startNavigation [method call]
-    LandingScreen ->> NavigationScreen: [pushForResult by NavigationSession.startNavigation]
+    LandingScreen ->> NavigationScreen: [pushForResult]
     NavigationScreen ->> NavigationScreen: stop action
     NavigationScreen ->> LandingScreen: [finish]
     LandingScreen -->> NavigationSession: stopNavigation [method call]
@@ -73,7 +73,7 @@ sequenceDiagram
     SearchScreen ->> LandingScreen: [finish]
     LandingScreen -->> NavigationSession: startNavigation [method call]
     create participant NavigationScreen
-    LandingScreen ->> NavigationScreen: [pushForResult by NavigationSession.startNavigation]
+    LandingScreen ->> NavigationScreen: [pushForResult]
     NavigationScreen ->> NavigationScreen: stop action
     destroy NavigationScreen
     NavigationScreen ->> LandingScreen: [finish]
