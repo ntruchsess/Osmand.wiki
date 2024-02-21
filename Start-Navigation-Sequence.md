@@ -1,6 +1,7 @@
 ```mermaid
 sequenceDiagram
     NavigationSession -->> NavigationSession: onStart
+    create participant LandingScreen
     NavigationSession -->> LandingScreen: onCreateScreen
     LandingScreen ->> SearchScreen: search action, [pushForResult]
     SearchScreen ->> RoutePreviewScreen: search result choosen, [pushForResult]
