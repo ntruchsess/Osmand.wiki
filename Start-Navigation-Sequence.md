@@ -6,7 +6,7 @@ sequenceDiagram
     SearchScreen ->> RoutePreviewScreen: search result choosen, [pushForResult]
     RoutePreviewScreen ->> SearchScreen: klick start, [finish]
     SearchScreen -->> NavigationSession: startNavigation [method call]
-    SearchScreen ->> NavigationScreen: [push via NavigationSession]
+    SearchScreen ->> NavigationScreen: [push by NavigationSession.startNavigation]
     SearchScreen ->> LandingScreen: [finish]
     NavigationScreen ->> NavigationScreen: stop action
     NavigationScreen -->> NavigationSession: stopNavigation [method call]
