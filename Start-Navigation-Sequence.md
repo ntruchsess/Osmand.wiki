@@ -16,7 +16,7 @@ sequenceDiagram
 
 issue: dpad back on the NavigationScreen opens the LandingScreen, but doesn't stop the Navigation
 
-full mermaid diagram source with creation/removal of participants:
+full mermaid diagram source with creation/removal of participants (not supported by github yet):
 ```
 sequenceDiagram
     NavigationSession -->> NavigationSession: onStart
