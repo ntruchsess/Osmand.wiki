@@ -21,3 +21,22 @@ flowchart TD
     AddToRouteScreen -->|insert after choosen| RoutePreviewScreen
 ```
 
+```mermaid
+flowchart TD
+    LandingScreen[Landing/Navigation-Screen] -->|intent with coordinates| RouteExistsDecision{route exists?}
+    LandingScreen -->|intent with query| SearchResultScreen
+    SearchResultScreen -->|search result choosen| RouteExistsDecision
+
+    RouteExistsDecision -->|yes| ExistingRouteDialogScreen
+    RouteExistsDecision -->|no| RoutePreviewScreen
+
+    LandingScreen -->|search action| SearchScreen
+    SearchScreen -->|search result choosen| RouteExistsDecision
+
+    ExistingRouteDialogScreen -->|add choosen| AddToRouteScreen
+    ExistingRouteDialogScreen -->|replace choosen| RoutePreviewScreen
+
+    AddToRouteScreen -->|insert after choosen| RoutePreviewScreen
+
+    RoutePreviewScreen -->|route choosen| LandingScreen
+```
