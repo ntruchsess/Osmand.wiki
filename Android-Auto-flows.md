@@ -1,3 +1,18 @@
+current:
+```mermaid
+flowchart TD
+    LandingScreen[LandingScreen] <-->|intent with coordinates / back| RoutePreviewScreen
+    LandingScreen <-->|intent with query / back| SearchResultScreen
+    LandingScreen <-->|search action / back| SearchScreen
+
+    SearchResultScreen <-->|search result choosen / back| RoutePreviewScreen
+    SearchScreen <-->|search result choosen / back| RoutePreviewScreen
+
+    RoutePreviewScreen -->|route choosen| NavigationScreen
+
+    NavigationScreen -->|stop| LandingScreen
+```
+current + add to existing route
 ```mermaid
 flowchart TD
     LandingScreen[LandingScreen] -->|intent with coordinates| RoutePreviewScreen
