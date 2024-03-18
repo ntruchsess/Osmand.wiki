@@ -12,6 +12,21 @@ flowchart TD
 
     NavigationScreen -->|stop| LandingScreen
 ```
+current with unified Landing/NavigationScreen:
+```mermaid
+flowchart TD
+    LandingScreen[Landing/NavigationScreen] <-->|intent with coordinates / back| RoutePreviewScreen
+    LandingScreen <-->|intent with query / back| SearchResultScreen
+    LandingScreen <-->|search action / back| SearchScreen
+
+    SearchResultScreen <-->|search result choosen / back| RoutePreviewScreen
+    SearchScreen <-->|search result choosen / back| RoutePreviewScreen
+
+    RoutePreviewScreen -->|route choosen / pop to root| LandingScreen
+
+    LandingScreen -->|stop| LandingScreen
+```
+
 current + add to existing route
 ```mermaid
 flowchart TD
